@@ -1,13 +1,19 @@
 The following sections will contain brief tutorials on the installation process on different OSs and notes on common installation issues across platforms. Version information for successful installations will also be noted as it becomes available.
 ## Windows
 Tested on: Matlab R2010a, VS2010, Windows 7 (32-bit, 64-bit), OpenCV2.2
-1.1 Install OpenCV
-    a) make sure to compile opencv 
-    b) make sure that system variable PATH includes the directory to the OpenCV DLLs 
-1.2 Check paths in 'compile.m' file
-1.3 run 'compile.m', if you get errors go to OpenTLD discussion group
-1.4 run 'run_TLD.m', TLD should track a motorbike
-(Taken from the master repository's README in commit 4649a5d93438b22f1891 on 14 April 2011.
+
+1) Install OpenCV
+
+1a) make sure to compile opencv
+
+1b) make sure that system variable PATH includes the directory to the OpenCV DLLs
+
+2) Check paths in 'compile.m' file
+
+3) run 'compile.m', if you get errors go to OpenTLD discussion group
+
+4) run 'run_TLD.m', TLD should track a motorbike
+(Taken from the master repository's README in commit 4649a5d93438b22f1891 on 14 April 2011.)
 ## Mac
 Installation on MacOS works, but there is not a tutorial at this time.
 ## Linux
