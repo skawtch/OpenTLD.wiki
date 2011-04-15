@@ -1,6 +1,7 @@
 The following sections will contain brief tutorials on the installation process on different OSs and notes on common installation issues across platforms. Version information for successful installations will also be noted as it becomes available.
 
 Layout of this page:
+
 * Windows
 
 * Mac
