@@ -1,33 +1,31 @@
-The following sections will contain brief tutorials on the installation process on different OSs and notes on common installation issues across platforms. Version information for successful installations will also be noted as it becomes available.
+### Windows
 
-Layout of this page:
+Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), OpenCV2.2
 
-* Windows
+1) Setup OpenCV
 
-* Mac
+   a) compile OpenCV
 
-* Linux
+   b) set system PATH variable to link to OpenCV DLLs
 
-* Common Issues when Compiling
+2) Setup mex compiler in Matlab 
 
-* Alternatives to Matlab
-## Windows
-Tested on: Matlab R2010a, VS2010, Windows 7 (32-bit, 64-bit), OpenCV2.2
+   a) run: mex -setup
 
-1) Install OpenCV
+   b) select Visual Studio 2010 compiler from the list
 
-1a) make sure to compile opencv
+3) Compilation of mex files
 
-1b) make sure that system variable PATH includes the directory to the OpenCV DLLs
+   a) check paths in 'compile.m' file
 
-2) Check paths in 'compile.m' file
-
-3) run 'compile.m', if you get errors go to OpenTLD discussion group
+   b) run 'compile.m', if you get errors go to OpenTLD discussion group
 
 4) run 'run_TLD.m', TLD should track a motorbike
-(Taken from the master repository's README in commit 4649a5d93438b22f1891 on 14 April 2011.)
+
+
 ## Mac
 Installation on MacOS works, but there is not a tutorial at this time.
+
 ## Linux
 1) Install OpenCV
 
