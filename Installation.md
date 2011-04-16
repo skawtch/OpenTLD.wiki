@@ -11,10 +11,10 @@ Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), Ope
 4) run 'run_TLD.m', TLD should track a motorbike
 
 
-## Mac
+### Mac
 Installation on MacOS works, but there is not a tutorial at this time.
 
-## Linux
+### Linux
 1) Install OpenCV
 
 	sudo apt-get install libcv-dev (this will most probably be 2.1)
