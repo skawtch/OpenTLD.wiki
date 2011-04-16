@@ -2,23 +2,11 @@
 
 Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), OpenCV2.2
 
-1) Setup OpenCV
+1) Install OpenCV2.2: compile OpenCV, set system PATH variable to link to OpenCV DLLs
 
-   a) compile OpenCV
+2) Setup mex compiler in Matlab: run: mex -setup, select Visual Studio 2010 compiler from the list
 
-   b) set system PATH variable to link to OpenCV DLLs
-
-2) Setup mex compiler in Matlab 
-
-   a) run: mex -setup
-
-   b) select Visual Studio 2010 compiler from the list
-
-3) Compilation of mex files
-
-   a) check paths in 'compile.m' file
-
-   b) run 'compile.m', if you get errors go to OpenTLD discussion group
+3) Compilation of mex files: check paths in 'compile.m' file, run 'compile.m'
 
 4) run 'run_TLD.m', TLD should track a motorbike
 
