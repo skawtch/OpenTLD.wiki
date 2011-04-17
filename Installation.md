@@ -1,6 +1,6 @@
 ### Windows
 
-Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), OpenCV2.2
+Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), OpenCV2.2. You will need some extension toolboxes for Matlab, see below.
 
 1) Install OpenCV2.2: compile OpenCV, set system PATH variable to link to OpenCV DLLs
 
@@ -19,7 +19,7 @@ Installation on MacOS works, but there is not a tutorial at this time.
 
 	sudo apt-get install libcv-dev (this will most probably be 2.1)
 
-2a) Install Matlab (>= R2009b). Possibly you will need some extension toolboxes (which?)
+2a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
 
 2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab
 
@@ -33,10 +33,18 @@ Installation on MacOS works, but there is not a tutorial at this time.
 
 5) run 'run_TLD.m', TLD should track a motorbike
 
-(Taken from the master in bilderduchi's fork, using the README in commit 33bef141d8d8ea87d9c0 on 15 April 2011.)
+(Taken from the master in bilderbuchi's fork, using the README in commit 33bef141d8d8ea87d9c0 on 15 April 2011.)
+
+## Needed Matlab extensions
+Image Acquisition Toolbox,
+Image Processing Toolbox,
+Signal Processing Blockset,
+Signal Processing Toolbox,
+Statistics Toolbox,
+Video and Image Processing Blockset
 
 ## Common Issues when Compiling
-* The tilde character ~ is used in some of the Matlab code as a dummy variable. Older versions of Matlab do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names.
+* The tilde character ~ is used in some of the Matlab code as a dummy variable. Older versions of Matlab (<R2009b) do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names. See [here](https://github.com/bilderbuchi/OpenTLD/commit/5f2b60dd547fd34a7960ed2cc87bf91f8ade1845)
 
 ## Alternatives to Matlab
 There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at https://github.com/bilderbuchi/OpenTLD/.
