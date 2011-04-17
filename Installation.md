@@ -21,11 +21,10 @@ Installation on MacOS works, but there is not a tutorial at this time.
 
 2a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
 
-2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab
+2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
 
-	You will need to install octave >=3.4.
-
-	Also, install octave extension packages miscellaneous, image, statistics from http://octave.sourceforge.net/packages.php
+You will need to install octave >=3.4 (<3.4 if you working around the tilde problem, see Common Issues).
+Also, install octave extension packages miscellaneous, image, statistics from http://octave.sourceforge.net/packages.php
 
 3) Check paths in 'compile.m' file
 
