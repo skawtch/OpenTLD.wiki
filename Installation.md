@@ -35,7 +35,7 @@ Installation on MacOS works, but there is not a tutorial at this time.
 
 (Taken from the master in bilderbuchi's fork, using the README in commit 33bef141d8d8ea87d9c0 on 15 April 2011.)
 
-## Needed Matlab extensions
+### Needed Matlab extensions
 Image Acquisition Toolbox,
 Image Processing Toolbox,
 Signal Processing Blockset,
