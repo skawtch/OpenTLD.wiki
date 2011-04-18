@@ -42,7 +42,9 @@ Statistics Toolbox,
 
 
 ## Common Issues when Compiling
-* The tilde character ~ is used in some of the Matlab code as a dummy variable. Older versions of Matlab (<R2009b) do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names. See [here](https://github.com/bilderbuchi/OpenTLD/commit/5f2b60dd547fd34a7960ed2cc87bf91f8ade1845)
+* The tilde character `~` is used in some of the Matlab code as a dummy variable. Older versions of Matlab (<R2009b) do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names. See [here](https://github.com/bilderbuchi/OpenTLD/commit/5f2b60dd547fd34a7960ed2cc87bf91f8ade1845)
+* An error like `error LNK2019: unresolved external symbol` or similar means that the linker hasn't found the libraries, which means that either the library path is wrong or that the library files haven't been built properly. 
+Examine the contents of the 'lib' variable just before mex is called, there should be a few files detected, if it's empty you need to sort it out. Resolving the external symbols is the job of the linker which means that all the files actually compiled fine and you're almost there. 
 
 ## Alternatives to Matlab
 There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at https://github.com/bilderbuchi/OpenTLD/.
