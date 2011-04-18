@@ -24,7 +24,7 @@ Installation on MacOS works, but there is not a tutorial at this time.
 2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
 
 You will need to install octave >=3.4 (<3.4 if you work around the tilde problem, see Common Issues).
-Also, install octave extension packages miscellaneous, image, statistics from http://octave.sourceforge.net/packages.php
+Also, install octave extension packages miscellaneous, image, statistics from [[http://octave.sourceforge.net/packages.php]].
 
 3) Check paths in 'compile.m' file
 
@@ -38,8 +38,7 @@ Also, install octave extension packages miscellaneous, image, statistics from ht
 Image Acquisition Toolbox,
 Image Processing Toolbox,
 Signal Processing Toolbox,
-Statistics Toolbox,
-
+Statistics Toolbox
 
 ## Common Issues when Compiling
 * The tilde character `~` is used in some of the Matlab code as a dummy variable. Older versions of Matlab (<R2009b) do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names. See [here](https://github.com/bilderbuchi/OpenTLD/commit/5f2b60dd547fd34a7960ed2cc87bf91f8ade1845)
@@ -47,6 +46,6 @@ Statistics Toolbox,
 Examine the contents of the 'lib' variable just before mex is called, there should be a few files detected, if it's empty you need to sort it out. Resolving the external symbols is the job of the linker which means that all the files actually compiled fine and you're almost there. 
 
 ## Alternatives to Matlab
-There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at https://github.com/bilderbuchi/OpenTLD/.
+There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at [[https://github.com/bilderbuchi/OpenTLD/]].
 
 This page is based in part on conversations on the OpenTLD discussion group at: [[http://groups.google.com/group/opentld/]]
