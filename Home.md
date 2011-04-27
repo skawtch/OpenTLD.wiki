@@ -7,3 +7,5 @@ Related pages:
 * [[Installation]]
 
 * [[Projects]]
+
+* [[FAQ]]
