@@ -1,14 +1,40 @@
 ### Windows
 
-Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit, 64-bit), OpenCV2.2. You will need some extension toolboxes for Matlab, see below.
-
+for Windows7 x 32bits:
+Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit), OpenCV2.2. 
+You will need some extension toolboxes for Matlab, see below.
 1) Install OpenCV2.2: compile OpenCV, set system PATH variable to link to OpenCV DLLs
-
 2) Setup mex compiler in Matlab: run: mex -setup, select Visual Studio 2010 compiler from the list
-
 3) Compilation of mex files: check paths in 'compile.m' file, run 'compile.m'
-
 4) run 'run_TLD.m', TLD should track a motorbike
+
+for Windows7 x 64bits:
+Matlab R2010b x 64bits
+Win7 x 64
+VS2010 x 64
+
+1) download OpenCV2.2 source (normal binary installer is 32-bit, so you will need to recompile all from source)
+2) configure CMake compiler for VS2010 64bit compiler
+  2.1) set opencv cmake build directory to OpenCV2.2/build64
+  2.2) configure & generate SLN file
+  2.3) open OpenCV.sln with VS2010 
+  2.4) build entire solution
+  2.5) build INSTALL project (this puts include files in the appropriate places)
+3) edit compile.m in TLD for the two openCV paths for include and lib; mine look like so:
+    include = ' -If:\dan\OpenCV-2.2.0\build64\include\opencv\ -If:\dan\OpenCV-2.2.0\build64\include\' ;
+    libpath = 'f:\dan\OpenCV-2.2.0\build64\lib';
+4) Add path to OpenCV2.2 dll's to the PATH environment variable: f:\dan\OpenCV-2.2.0\build64\bin'
+5) In TLD source, comment out the following lines in lk.cpp, fern.cpp, and bb_overlap.cpp  
+    #ifdef _CHAR16_T 
+    #define CHAR16_T 
+    #endif 
+   Otherwise, you will get an error about int being undefined which is a no-no in 2010. 
+6) In Matlab, run compile.m 
+  6.1) If you get include errors, see 2.5
+7) run run_TLD.m
+  7.1) If you get a 32-bit error, make sure your path points to the 64bit version of OpenCV dll's
+
+
 
 
 ### Mac
