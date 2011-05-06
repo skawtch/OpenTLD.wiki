@@ -42,7 +42,7 @@ VS2010 x 64
 
     include = ' -If:\dan\OpenCV-2.2.0\build64\include\opencv\ -If:\dan\OpenCV-2.2.0\build64\include\' ;
 
-    libpath = 'f:\dan\OpenCV-2.2.0\build64\lib\';
+    libpath = 'f:\dan\OpenCV-2.2.0\build64\lib';
 
 4) Add path to OpenCV2.2 dll's to the PATH environment variable: f:\dan\OpenCV-2.2.0\build64\bin'
 
