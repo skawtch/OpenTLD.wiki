@@ -12,3 +12,7 @@ The branch intends to maintain complete Matlab compatibility for easy comparison
 For now, the most advanced version can probably be found [here](https://github.com/bilderbuchi/OpenTLD), but check the [commit network](https://github.com/bilderbuchi/OpenTLD/network) if there have been other developments.
 
 As of April 27th, the Octave code is executing/running, but the code [does not track correctly](https://github.com/zk00006/OpenTLD/issues/9). Effort is needed to find the remaining bugs.
+
+* **[octave] Warning: unable to find mkoctfile in expected location:**
+
+mkoctfile is missing. Normally, it is part of the octave-headers package.
