@@ -70,7 +70,32 @@ VS2010 x 64
 
 
 ### Mac
-Installation on MacOS works, but there is not a tutorial at this time.
+1) Install Xcode
+
+you can get the old version free at http://developer.apple.com/ (you will need to register a free developer account), alternatively get it from the Mac AppStore
+
+3) Install OpenCV 
+
+follow the instructions for OSX here: http://opencv.willowgarage.com/wiki/InstallGuide
+
+4a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
+
+4b) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
+
+4c) run 'compile.m' in matlab.
+
+4d) run 'run_TLD.m'   it should track a Motorbike
+
+5) Optional:
+
+if you want to track other things with you webcam/isight you have to edit 'initcamera.m' and change 'winvideo' to 'macvideo' or any other adapter you have installed (you can get a list of all installed adapter names by typing: `imaqhwinfo` in matlab ). For the built in isight only `source.vid = videoinput('macvideo', 1);` seems to work.
+
+You also have to edit the line
+
+`opt.source          = struct('camera',0,'input','_input/','bb0',[]);`
+in 'run_TLD.m' to
+
+`opt.source          = struct('camera',1,'input','_input/','bb0',[]);`
 
 ### Linux
 1) Install OpenCV
