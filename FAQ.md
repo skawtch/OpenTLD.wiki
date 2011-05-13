@@ -4,6 +4,10 @@
 
 Check in the [[Installation]] wiki page if you find relevant information. Then, search in the [OpenTLD google group](https://groups.google.com/forum/#!forum/opentld) for your problem. **Only** if you don't find a relevant discussion, open a new thread there, and add the problem and solution to the Wiki here on github (it is editable by everybody for now).
 
+* **lk.cpp [...] error: cv.h: No such file or directory**
+
+Either you have not installed the header files of openCV (Ubuntu: Package libcv-dev), or something is wrong with your library paths.
+
 * **What's up with the Octave branch?**
 
 The octave branch is intended to offer people who don't/can't use Matlab an open-source alternative by using the Matlab replacement [Octave](http://www.gnu.org/software/octave/). 
