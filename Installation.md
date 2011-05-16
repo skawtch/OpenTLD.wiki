@@ -74,7 +74,7 @@ VS2010 x 64
 
 you can get the old version free at http://developer.apple.com/ (you will need to register a free developer account), alternatively get it from the Mac AppStore
 
-3) [[Install OpenCV for OS X]] 
+3) Install OpenCV (see [[Installing OpenCV for OS X]] for help) 
 
 4a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
 
