@@ -18,9 +18,17 @@ Its simplest to use the official pre-packaged OS-X binary. You can also install 
 
   * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
-* Install dependencies for the above ^^ octave packages.
+* Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`.
 
   * `brew install gfortran`
+
+  * `brew link gfortran`
+
+  * `ln -s /usr/local/lib/gcc/i686-apple-darwin10/4.2.1/libgfortran.a /usr/local/lib`
+
+  * `ln -s /usr/local/lib/gcc/i686-apple-darwin10/4.2.1/libgfortranbegin.a /usr/local/lib`
+
+  * `ln -s /usr/local/lib/gcc/i686-apple-darwin10/4.2.1/libgfortranbegin.la /usr/local/lib`
 
 * Now install the octave packages with octave
   
