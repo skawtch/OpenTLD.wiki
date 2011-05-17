@@ -6,7 +6,7 @@ We can install octave with `brew install octave --build32`. Compiling Octave thi
 
 * Install Octave by 1 of 2 ways:
 
-  * `brew install octave --build32` (recommended)
+  * `brew install graphicsmagick --with-magick-plus-plus && brew install fltk --HEAD && brew install octave --build32` (recommended)
 
   * Or download [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
 
