@@ -35,4 +35,4 @@ As of April 27th, the Octave code is executing/running, but the code [does not t
 
 * **[octave] Warning: unable to find mkoctfile in expected location:**
 
-mkoctfile is missing. Normally, it is part of the octave-headers package.
+mkoctfile is missing. Normally on Linux it is part of the octave-headers package.
