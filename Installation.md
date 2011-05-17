@@ -74,15 +74,19 @@ VS2010 x 64
 
 you can get the old version free at http://developer.apple.com/ (you will need to register a free developer account), alternatively get it from the Mac AppStore
 
+2a)  Install Matlab (>= R2009b) (>=R2011a for webcam support). You will need some extension toolboxes, see below.
+
+2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
+
+The page [[MacOctave]] gives instructions for installing Octave on Mac OS X.
+
 3) Install OpenCV (see [[Installing OpenCV for OS X]] for help) 
 
-4a) Install Matlab (>= R2009b) (>=R2011a for webcam support). You will need some extension toolboxes, see below.
+4a) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
 
-4b) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
+4b) run 'compile.m' in matlab.
 
-4c) run 'compile.m' in matlab.
-
-4d) run 'run_TLD.m'   it should track a Motorbike
+4c) run 'run_TLD.m'   it should track a Motorbike
 
 5) Optional:
 
