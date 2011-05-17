@@ -76,7 +76,7 @@ you can get the old version free at http://developer.apple.com/ (you will need t
 
 3) Install OpenCV (see [[Installing OpenCV for OS X]] for help) 
 
-4a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
+4a) Install Matlab (>= R2009b) (>=R2011a for webcam support). You will need some extension toolboxes, see below.
 
 4b) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
 
