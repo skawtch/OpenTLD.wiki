@@ -6,7 +6,7 @@ With this method, we use official pre-packaged OS-X binary. You can alternativel
 
 * `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/` (assuming that `~/bin` is on your `$PATH`). Only link the `octave` binary, and do not put `Resources/bin/` on your `$PATH`.
 
-* Octave packages. These versions vv may not be latest. Download the latest versions from: [[http://octave.sourceforge.net/packages.php]]:
+* The Octave packages we need for OpenTLD. Might be slightly out-of-date so check the latest versions from: [[http://octave.sourceforge.net/packages.php]]
 
   * [[http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz]]
 
