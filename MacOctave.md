@@ -2,8 +2,6 @@
 
 We can install everything as either 32-bit. Or as 64-bit. But not a mixture of both. I tried both and ended up with 64-bit homebrew. Since for me, homebrew failed to compile octave as 32-bit only (despite applying the `--build32` flag). For that reason its suggested to try the 64-bit homebrew compilation first of all.
 
-A faster way to install Octave on the Mac is to download the official binary. However the pre-built `Octave.app` may contain both 32-bit and `x86_64` binaries. Therefore OS X will run `octave` as `x86_64` before attempting to load associated dependencies. Similarly this may break OpenTLD if pointing to 32-bit binaries (OpenCV, GNU Fortran). Another drawback of `Octave.app` is that being in a self-contained bundle, the system paths / library paths and configuration don't seem to work as well as for the homebrew version.
-
 ## 64-bit
 
   * `brew install graphicsmagick --with-magick-plus-plus && brew install fltk --HEAD && brew install octave`
@@ -19,9 +17,9 @@ A faster way to install Octave on the Mac is to download the official binary. Ho
 
 * Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. Notice that the `x86_64/` part of the path isn't required for 32-bit.
 
-  * `brew install gfortran --build32`
+  * `brew install gfortran`
 
-  * `brew link gfortran --build32`
+  * `brew link gfortran`
 
   * `ln -sf /usr/local/lib/gcc/i686-apple-darwin10/4.2.1/x86_64/libgfortran.a /usr/local/lib`
 
@@ -40,7 +38,7 @@ A faster way to install Octave on the Mac is to download the official binary. Ho
 
 ## 32-bit
 
-Its necessary to install octave with `brew install octave --build32`. Having to compile Octave in its entirety is also a longer process.
+Its necessary to install octave with `brew install octave --build32`. Perhaps this flag result in a 32-bit only Octave on your system. Not actually sure the reason for this so its recommended to try the 64-bit approach instead.
 
   * `brew install graphicsmagick --with-magick-plus-plus && brew install fltk --HEAD && brew install octave --build32`
 
@@ -131,6 +129,10 @@ Run `octave --version` to check the architecture
     Read http://www.octave.org/bugs.html to learn how to submit bug reports.
 
 ## Octave.app
+
+This isn't currently recommended. But remains a valid alternative to the homebrew version.
+
+The draw is a faster way to install Octave on the Mac, by downloading the official binary. However this pre-built `Octave.app` may contain both 32-bit and `x86_64` binaries. And OS X will run `octave` as `x86_64` before attempting to load associated dependencies. So similarly, this may be difficult to run as 32-bit, and may break OpenTLD if Octave is pointing to 32-bit binaries (OpenCV, GNU Fortran). A second drawback of `Octave.app` is that it is a self-contained bundle. Therefore the system paths / library paths and configuration don't seem to be setup as well as for the homebrew version.
 
   * Download [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) from [Sourceforge](http://octave.sourceforge.net/)
 
