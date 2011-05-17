@@ -1,6 +1,8 @@
-Installing Octave on Mac (for OpenTLD)
+Installing Octave on Mac for OpenTLD (all 32-bit)
 
-Its simplest to use the official pre-packaged OS-X binary. You can also install octave with `brew install octave`. However compiling takes longer since octave has many dependencies.
+The quickest way to install Octave is to download the official pre-packaged OS-X binary. However it seems that `Octave.app` actually comes pre-built as `x86_64`. Therefore its recommended not to use Octave.app, unless you have built everything else as `x86_64`.
+
+You can install octave with `brew install octave --build32`. However compiling takes longer since Octave has so many dependencies.
 
 * Install [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
 
@@ -18,11 +20,11 @@ Its simplest to use the official pre-packaged OS-X binary. You can also install 
 
   * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
-* Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`.
+* Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. Note that without the `--build32` flag then `/usr/local/lib/gcc/i686-apple-darwin10/4.2.1` also has a `/x86_64` subdirectory (ie for the 64-bit version).
 
-  * `brew install gfortran`
+  * `brew install gfortran --build32`
 
-  * `brew link gfortran`
+  * `brew link gfortran --build32`
 
   * `ln -s /usr/local/lib/gcc/i686-apple-darwin10/4.2.1/libgfortran.a /usr/local/lib`
 
