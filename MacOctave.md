@@ -4,16 +4,17 @@ We can install everything as either 32-bit. Or as 64-bit. But not a mixture of b
 
 ## 64-bit
 
-  * `brew install graphicsmagick --with-magick-plus-plus && brew install fltk --HEAD && brew install octave`
+    brew install graphicsmagick --with-magick-plus-plus
+    brew install fltk --HEAD
+    brew install octave
 
-* Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
+Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
-  * [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
+* [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
 
-  * [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
+* [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
 
-  * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
-
+* [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
 Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. Notice that the `x86_64/` part of the path isn't required for 32-bit.
 
@@ -36,16 +37,17 @@ Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't insta
 
 Its necessary to install octave with `brew install octave --build32`. Perhaps this flag result in a 32-bit only Octave on your system. Not actually sure the reason for this so its recommended to try the 64-bit approach instead.
 
-  * `brew install graphicsmagick --with-magick-plus-plus && brew install fltk --HEAD && brew install octave --build32`
+    brew install graphicsmagick --with-magick-plus-plus
+    brew install fltk --HEAD
+    brew install octave --build32
 
-* Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
+Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
-  * [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
+* [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
 
-  * [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
+* [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
 
-  * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
-
+* [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
 Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. 64-bit Note: To build the 64-bit libs (without `--build32`) then link instead to inside the `/x86_64` subdirectory of `/usr/local/lib/gcc/i686-apple-darwin10/4.2.1`.
 
