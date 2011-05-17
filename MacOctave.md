@@ -12,11 +12,11 @@ Its simplest to use the official pre-packaged OS-X binary. You can also install 
 
 * Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
-  * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
-
   * [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
 
   * [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
+
+  * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
 * Install dependencies for the above ^^ octave packages.
 
