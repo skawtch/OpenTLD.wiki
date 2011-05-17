@@ -6,15 +6,15 @@ We can install octave with `brew install octave --build32`. Compiling Octave thi
 
 * Install Octave by 1 of 2 ways:
 
-  * [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
-
   * `brew install octave --build32` (recommended)
 
-* `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/`
+  * Or download [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
 
-  * This is assuming that `~/bin` is on your `$PATH`.
+    * `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/`
 
-  * Only link directly to the `octave` binary. NEVER add `.../Resources/bin/` to your `$PATH`.
+      * This is assuming that `~/bin` is on your `$PATH`.
+
+      * Only link directly to the `octave` binary. NEVER add `.../Resources/bin/` to your `$PATH`.
 
 * Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
