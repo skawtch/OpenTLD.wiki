@@ -24,7 +24,7 @@ We can install octave with `brew install octave --build32`. Compiling Octave thi
 
   * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
-* Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. Note that without the `--build32` flag then `/usr/local/lib/gcc/i686-apple-darwin10/4.2.1` also has a `/x86_64` subdirectory (ie for the 64-bit version).
+* Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't install `libgfortran` to your default library path (even with `brew link`). So we also must create links to `libgfortran` in `/usr/local/lib`. 64-bit Note: To build the 64-bit libs (without `--build32`) then link instead to inside the `/x86_64` subdirectory of `/usr/local/lib/gcc/i686-apple-darwin10/4.2.1`.
 
   * `brew install gfortran --build32`
 
