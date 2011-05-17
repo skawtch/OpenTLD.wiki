@@ -37,3 +37,7 @@ Its simplest to use the official pre-packaged OS-X binary. You can also install 
   * `echo pkg install statistics-1.0.10.tar.gz | octave`
 
   * `echo pkg install image-1.0.14.tar.gz | octave`
+
+* Run the mac-compatible version of `compile.m`. NOTE !! You may still have to remove the `-O` switch from the lines that start `mex -O` (in Mac section). But only if you see the following error:
+
+  * `mkoctfile: unrecognized argument -O`
