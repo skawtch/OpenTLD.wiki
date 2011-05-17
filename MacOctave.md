@@ -1,24 +1,24 @@
 Installing Octave on Mac (for OpenTLD)
 
-With this method, we use official pre-packaged OS-X binary. You can alternatively install octave with `brew install octave`. However that can approach take a while since octave has many dependencies.
+Its simplest to use the official pre-packaged OS-X binary. You can also install octave with `brew install octave`. However compiling takes longer since octave has many dependencies.
 
-* Install [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) from [[http://octave.sourceforge.net/]]
+* Install [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
 
 * `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/` (assuming that `~/bin` is on your `$PATH`). Only link the `octave` binary, and do not put `Resources/bin/` on your `$PATH`.
 
-* The Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
+* Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
-  * [[http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz]]
+  * [image](http://sourceforge.net/projects/octave/files/image-1.0.14.tar.gz)
 
-  * [[http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz]]
+  * [miscellaneous](http://sourceforge.net/projects/octave/files/miscellaneous-1.0.11.tar.gz)
 
-  * [[http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz]]
+  * [statistics](http://sourceforge.net/projects/octave/files/statistics-1.0.10.tar.gz)
 
 * Install dependencies for the above ^^ octave packages.
 
   * `brew install gfortran`
 
-* Install the octave packages with octave
+* Now install the octave packages with octave
   
   * `echo pkg install miscellaneous-1.0.11.tar.gz | octave`
 
