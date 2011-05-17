@@ -4,7 +4,11 @@ Its simplest to use the official pre-packaged OS-X binary. You can also install 
 
 * Install [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
 
-* `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/` (assuming that `~/bin` is on your `$PATH`). Only link the `octave` binary, and do not put `Resources/bin/` on your `$PATH`.
+* `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/`
+
+  * This is assuming that `~/bin` is on your `$PATH`.
+
+  * Only link directly to the `octave` binary. NEVER add `.../Resources/bin/` to your `$PATH`.
 
 * Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
