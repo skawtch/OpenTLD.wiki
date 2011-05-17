@@ -84,7 +84,7 @@ The page [[MacOctave]] gives instructions for installing Octave on Mac OS X.
 
 4a) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
 
-4b) run 'compile.m' in matlab.
+4b) run 'compile.m', (either in matlab or octave). If you get errors go to OpenTLD discussion group
 
 4c) run 'run_TLD.m'   it should track a Motorbike
 
