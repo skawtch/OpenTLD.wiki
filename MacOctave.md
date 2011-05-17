@@ -1,10 +1,14 @@
-Installing Octave on Mac for OpenTLD (all 32-bit)
+Installing Octave for OpenTLD on Mac
 
-The quickest way to install Octave is to download the official pre-packaged OS-X binary. However it seems that `Octave.app` actually comes pre-built as `x86_64`. Therefore its recommended not to use Octave.app, unless you have built everything else as `x86_64`.
+The fastest and easiest way to install Octave on the Mac is to download the official binary. However the pre-built `Octave.app` Universal Binary also contains `x86_64` build. Therefore OS X will will run `octave` as `x86_64` by default. This breaks OpenTLD when linking to 32-bit binaries (OpenCV, GNU Fortran).
 
-You can install octave with `brew install octave --build32`. However compiling takes longer since Octave has so many dependencies.
+We can install octave with `brew install octave --build32`. Compiling Octave this way is a much longer process. Because of all the dependencies.
 
-* Install [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
+* Install Octave by 1 of 2 ways:
+
+  * [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) available from [Octave on Sourceforge](http://octave.sourceforge.net/)
+
+  * `brew install octave --build32` (recommended)
 
 * `ln -sf /Applications/Octave.app/Contents/Resources/bin/octave ~/bin/`
 
