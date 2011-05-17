@@ -7,6 +7,7 @@ We can install everything as either 32-bit. Or as 64-bit. But not a mixture of b
     brew install graphicsmagick --with-magick-plus-plus
     brew install fltk --HEAD
     brew install octave
+    brew install gnuplot
 
 Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
@@ -40,6 +41,7 @@ Its necessary to install octave with `brew install octave --build32`. Perhaps th
     brew install graphicsmagick --with-magick-plus-plus
     brew install fltk --HEAD
     brew install octave --build32
+    brew install gnuplot --build32
 
 Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
