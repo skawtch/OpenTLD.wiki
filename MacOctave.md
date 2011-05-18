@@ -7,7 +7,7 @@ We can install everything as either 32-bit. Or as 64-bit. But not a mixture of b
     brew install graphicsmagick --with-magick-plus-plus
     brew install fltk --HEAD
     brew install octave
-    echo 'graphics_toolkit ("fltk")' > ~/.octaverc
+    echo 'graphics_toolkit ("fltk")' >> ~/.octaverc
 
 Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
@@ -41,7 +41,7 @@ Its necessary to install octave with `brew install octave --build32`. Perhaps th
     brew install graphicsmagick --with-magick-plus-plus
     brew install fltk --HEAD
     brew install octave --build32
-    echo 'graphics_toolkit ("fltk")' > ~/.octaverc
+    echo 'graphics_toolkit ("fltk")' >> ~/.octaverc
 
 Download the Octave packages we need for OpenTLD. Latest versions are at [[http://octave.sourceforge.net/packages.php]].
 
@@ -68,6 +68,8 @@ Misc ^^ depends on GNU Fortran so install it. Currently Mac homebrew won't insta
   * `echo pkg install image-1.0.14.tar.gz | octave`
 
 ## Possible errors
+
+### Architecture error
 
 Usually its architecture mismatch. A mixture of 32-bit and 64-bit libraries
 
@@ -123,6 +125,20 @@ Run `octave --version` to check the architecture
     For more information, visit http://www.octave.org/help-wanted.html
     
     Read http://www.octave.org/bugs.html to learn how to submit bug reports.
+
+#### GNU Plot Error
+
+Shouldn't happen anymore if you follow the instructions ^^ above exactly. Anything referring to the `gnuplot` program executable. For example `gnuplot` not found, failed `exec()`, etc.
+
+Or perhaps this error [[https://gist.github.com/977731]]
+
+    gnuplot> C
+             ^
+             line 0: invalid command
+
+Its because Octave is configured to use GNU Plot by default. OpenTLD currently uses the `fltk` graphics backend. Add this line to your `~/.octaverc`
+
+    echo 'graphics_toolkit ("fltk")' >> ~/.octaverc
 
 ## Octave.app
 
