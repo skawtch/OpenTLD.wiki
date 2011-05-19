@@ -1,4 +1,4 @@
-# FAQ - Frequently Asked Questions
+# **F**requently **A**sked **Q**uestions and troubleshooting information
 
 * **I have trouble installing/running, what should I do?**
 
@@ -23,6 +23,10 @@ Something similar may be necessary if you get problems with **libraw1394.so.8**
 
      mv libdc1394.so.22* ./oldlibs
 
+* **error LNK2019: unresolved external symbol**
+
+An error like `error LNK2019: unresolved external symbol` or similar means that the linker hasn't found the libraries, which means that either the library path is wrong or that the library files haven't been built properly. 
+Examine the contents of the 'lib' variable just before mex is called, there should be a few files detected, if it's empty you need to sort it out. Resolving the external symbols is the job of the linker which means that all the files actually compiled fine and you're almost there. 
 
 * **[octave] What's up with the Octave branch?**
 
@@ -36,3 +40,7 @@ As of April 27th, the Octave code is executing/running, but the code [does not t
 * **[octave] Warning: unable to find mkoctfile in expected location:**
 
 mkoctfile is missing. Normally on Linux it is part of the octave-headers package.
+
+* **Invalid function argument ~ (or similar message)**
+
+The tilde character `~` is used in some of the Matlab code as a dummy variable. Older versions of Matlab (<R2009b) do not support this notation, though, so you may need to replace these characters with your own (arbitrary) variable names. The current branches in the [bilderbuchi repository](https://github.com/bilderbuchi/OpenTLD/) have this change already applied. To see the actual changes/commits (not necessary for the normal user), see [here](https://github.com/bilderbuchi/OpenTLD/commit/5f2b60dd547fd34a7960ed2cc87bf91f8ade1845) and [here](https://github.com/bilderbuchi/OpenTLD/commit/caeb93ea2882468a1a1c3261692e03622930f092).
