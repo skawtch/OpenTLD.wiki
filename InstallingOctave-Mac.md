@@ -1,4 +1,4 @@
-# Installing Octave for OpenTLD on Mac
+# Installing Octave on Mac
 
 We can install everything as either 32-bit. Or as 64-bit. But not a mixture of both. I tried both and ended up with 64-bit homebrew. Since for me, homebrew failed to compile octave as 32-bit only (despite applying the `--build32` flag). For that reason its suggested to try the 64-bit homebrew compilation first of all.
 
