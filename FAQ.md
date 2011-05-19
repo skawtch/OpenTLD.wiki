@@ -2,7 +2,7 @@
 
 * **I have trouble installing/running, what should I do?**
 
-Check in the [[Installation]] and [[FAQ]] wiki page if you find relevant information. Then, search in the [OpenTLD google group](https://groups.google.com/forum/#!forum/opentld) for your problem. **Only** if you don't find a relevant discussion, open a new thread there, and add the problem and solution to the Wiki here on github (it is editable by everybody for now).
+Check in the [[Installation]] and this [[FAQ]] wiki page if you find relevant information. Then, search in the [OpenTLD google group](https://groups.google.com/forum/#!forum/opentld) for your problem. **Only** if you don't find a relevant discussion, open a new thread there, and add the problem and solution to the Wiki here on github (it is editable by everybody for now).
 
 * **lk.cpp [...] error: cv.h: No such file or directory**
 
@@ -35,7 +35,7 @@ This version is not official for now, and lives in a branch separate from the [o
 The branch intends to maintain complete Matlab compatibility for easy comparison. 
 For now, the most advanced version can probably be found [here](https://github.com/bilderbuchi/OpenTLD), but check the [commit network](https://github.com/bilderbuchi/OpenTLD/network) if there have been other developments.
 
-As of April 27th, the Octave code is executing/running, but the code [does not track correctly](https://github.com/zk00006/OpenTLD/issues/9). Effort is needed to find the remaining bugs.
+As of May 18th, the Octave code in the [debug branch](https://github.com/bilderbuchi/OpenTLD/commits/debug) is executing and tracking. Effort is needed to resolve the remaining [Issues](https://github.com/bilderbuchi/OpenTLD/issues?sort=created&direction=desc&_pjax=true&state=open).
 
 * **[octave] Warning: unable to find mkoctfile in expected location:**
 
