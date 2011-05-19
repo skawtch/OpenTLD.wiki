@@ -1,6 +1,6 @@
 ### Windows
 
-for Windows7 x 32bits:
+**Windows7 x 32bits:**
 
 Tested on: Matlab R2010a, MS Visual Studio 2010, Windows 7 (32-bit), OpenCV2.2. 
 
@@ -15,7 +15,7 @@ You will need some extension toolboxes for Matlab, see below.
 4) run 'run_TLD.m', TLD should track a motorbike
 
 
-for Windows7 x 64bits:
+**Windows7 x 64bits:**
 
 Matlab R2010b x 64bits
 
@@ -66,6 +66,17 @@ VS2010 x 64
 
 
 
+**Alternative setup for Windows 7 x64:**
+
+Matlab R2010a patched to work with Visual studio 2010 
+
+Patch download link: http://www.mathworks.com/support/solutions/en/data/1-D5W493/?solution=1-D5W493
+
+Visual Studio 2010
+
+OpenCV2.2 32 bit version
+
+To make it work simply follow the windows 7 x32 bits step guide above
 
 
 
