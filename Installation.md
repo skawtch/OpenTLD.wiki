@@ -88,8 +88,7 @@ you can get the old version free at http://developer.apple.com/ (you will need t
 2a)  Install Matlab (>= R2009b) (>=R2011a for webcam support). You will need some extension toolboxes, see below.
 
 2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
-
-The page [[MacOctave]] gives instructions for installing Octave on Mac OS X.
+See the section _Alternatives to Matlab_ below for more info.
 
 3) Install OpenCV (see [[Installing OpenCV for OS X]] for help) 
 
@@ -118,17 +117,13 @@ in 'run_TLD.m' to
 2a) Install Matlab (>= R2009b). You will need some extension toolboxes, see below.
 
 2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
-
-You will need to install octave >=3.4 (<3.4 if you work around the tilde problem, see Common Issues).
-Also, install octave extension packages miscellaneous, image, statistics from [[http://octave.sourceforge.net/packages.php]].
+See the section _Alternatives to Matlab_ below for more info.
 
 3) Check paths in 'compile.m' file
 
 4) run 'compile.m', (either in matlab or octave). If you get errors go to OpenTLD discussion group
 
 5) run 'run_TLD.m', TLD should track a motorbike
-
-(Taken from the master in bilderbuchi's fork, using the README in commit 33bef141d8d8ea87d9c0 on 15 April 2011.)
 
 ### Needed Matlab extensions
 Image Acquisition Toolbox,
@@ -140,6 +135,10 @@ Statistics Toolbox
 See the [[FAQ]] wiki page for more info about common errors and how to resolve them.
 
 ## Alternatives to Matlab
-There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at [[https://github.com/bilderbuchi/OpenTLD/]].
+There is an active group of people from the [Google Group](http://groups.google.com/group/opentld/) working toward an implementation using [Octave](http://www.gnu.org/software/octave/) instead of Matlab. 
+
+To find information about how to install Octave on all three platforms, see [[Installing-Octave]].
+
+Until development with Octave is stable, you will find the most recent updates of the Octave compatible code at [[https://github.com/bilderbuchi/OpenTLD/]].
 
 This page is based in part on conversations on the OpenTLD discussion group at: [[http://groups.google.com/group/opentld/]]
