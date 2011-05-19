@@ -1,6 +1,10 @@
 This page will contain infos regarding the installation of Octave.
 _Under construction_
 
+## Common advice
+
+You will need to install octave, and the octave extension packages miscellaneous, image, statistics from [[http://octave.sourceforge.net/packages.php]].
+
 ## Installation instructions for the different platforms
 
 [[InstallingOctave-Linux]]
