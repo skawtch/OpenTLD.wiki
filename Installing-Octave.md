@@ -5,6 +5,10 @@ _Under construction_
 
 You will need to install octave, and the octave extension packages miscellaneous, image, statistics from [[http://octave.sourceforge.net/packages.php]].
 
+For installation instructions from the octave developers, see http://wiki.octave.org/wiki.pl?CategoryInstall
+
+For instructions on how to build octave from source, see http://wiki.octave.org/wiki.pl?BuildFromSource
+
 ## Installation instructions for the different platforms
 
 [[InstallingOctave-Linux]]
