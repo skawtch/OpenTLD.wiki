@@ -14,6 +14,6 @@ At this point you should be able to execute `octave --version` and see `GNU Octa
 
 Now you will have to install the following packages to run OpenTLD: image, miscellaneous, statistics. And optionally sockets if you want to use webcam.
 
-To install the packages, [download then](http://octave.sourceforge.net/packages.php), and run `echo pkg install <package-version.tar.gz | octave` inside the directory where you saved the files.
+To install the packages, [download them](http://octave.sourceforge.net/packages.php), and run `echo pkg install <package-version.tar.gz> | octave` inside the directory where you saved the files.
 
 You can see if the package is installed by running `pkg list` inside octave. 
