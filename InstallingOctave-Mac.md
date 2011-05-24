@@ -144,7 +144,7 @@ Its because Octave is configured to use GNU Plot by default. OpenTLD currently u
 
 This isn't currently recommended. But remains a valid alternative to the homebrew version.
 
-The draw is a faster way to install Octave on the Mac, by downloading the official binary. However this pre-built `Octave.app` may contain both 32-bit and `x86_64` binaries. And OS X will run `octave` as `x86_64` before attempting to load associated dependencies. So similarly, this may be difficult to run as 32-bit, and may break OpenTLD if Octave is pointing to 32-bit binaries (OpenCV, GNU Fortran). A second drawback of `Octave.app` is that it is a self-contained bundle. Therefore the system paths / library paths and configuration don't seem to be setup as well as for the homebrew version.
+The draw is a faster way to install Octave on the Mac, by downloading the official binary. A drawback of `Octave.app` is that configuration and load paths / library paths don't seem to as good as the homebrew version. Also, this distribution is labeled i386. However in truth `Octave.app` actually contains both 32-bit and `x86_64` versions (thanks to Xcode Universal Binary). OS X will probably select to run `octave` as `x86_64` by default when you launch it. So this i386 label is likely to be confusing to some. The dyld loading of opentld dependencies (Open CV and GNU Fortran) occurs independently and after octave is loaded by Mac OS X. Its easily broken if any of them are 32-bit binaries since octave was selected at launch to be 64-bit.
 
   * Download [Octave.app](http://sourceforge.net/projects/octave/files/Octave%20MacOSX%20Binary) from [Sourceforge](http://octave.sourceforge.net/)
 
