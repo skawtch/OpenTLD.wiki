@@ -1,6 +1,6 @@
 # Installing octave on linux
 ## Octave 3.4
-For now, this is the only octave version that OpenTLD works. There is an effort to make the code execute properly on 3.2 but this is a work in progress.
+This is the only octave version that OpenTLD works on. Supporting 3.2 is not possible because of missing essential features. 
 ### Ubuntu 10.04 LTS
 The following steps should set up a basic Octave system:
 
