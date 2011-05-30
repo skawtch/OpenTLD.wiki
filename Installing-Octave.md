@@ -3,6 +3,8 @@ _Under construction_
 
 ## Common advice
 
+Octave 3.4 is the only octave version that OpenTLD works on. Supporting 3.2 is not possible because of missing essential features. 
+
 You will need to install octave, and the octave extension packages miscellaneous, image, statistics from [[http://octave.sourceforge.net/packages.php]].
 
 For installation instructions from the octave developers, see http://wiki.octave.org/wiki.pl?CategoryInstall
