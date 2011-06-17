@@ -23,6 +23,8 @@ Note: consider using .jpg which might save disk space and time (during tracking)
 `opt.source = struct('camera',0,'input','/path/to/input/', ...`
 5. Run `run_TLD.m` to start tracking.
 
+It is also possible to load videos without converting them first. See [this](https://github.com/zk00006/OpenTLD/issues/6) issue.
+
 ## Make a movie of the tracking process
 Maybe you would like to make a movie of the tracking process to show it to others. You can use [screen capture software](http://en.wikipedia.org/wiki/Comparison_of_screencasting_software) like Camtasia (Windows), but here's an alternative:
 
