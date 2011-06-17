@@ -9,3 +9,5 @@ Related pages:
 * [[Projects]]
 
 * [[FAQ]]
+
+* [[Getting Started]]
