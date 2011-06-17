@@ -19,9 +19,13 @@ You've seen the motor bike example running, but how do you load your own movie?
 2. Make a new folder for your own movie (we take /path/to/input/ as an example path).
 3. Convert the movie. For ffmpeg, use: `ffmpeg -i movie.avi -sameq /path/to/input/%5d.png`.
 Note: consider using .jpg which might save disk space and time (during tracking).
-4. Tell TLD where your movie is found by opening `run_TLD.m` and changing `input` to the folder like this:
+4. (optional) Define the bounding box of the first frame by creating `/path/to/input/init.txt` and filling it with the following numbers:
+`X_topleft,Y_topleft,X_bottomright,Y_bottomright`. For example: `101,200,320,299`
+You can determine those numbers by opening the first frame in a [picture editor](http://en.wikipedia.org/wiki/Comparison_of_raster_graphics_editors) and use the mouse XY position.
+If you skip this step, OpenTLD will ask you to draw the bounding box yourself, but it won't create an `init.txt`, so you'll have to draw it each time you use this video.
+5. Tell TLD where your movie is found by opening `run_TLD.m` and changing `input` to the folder like this:
 `opt.source = struct('camera',0,'input','/path/to/input/', ...`
-5. Run `run_TLD.m` to start tracking.
+6. Run `run_TLD.m` to start tracking.
 
 It is also possible to load videos without converting them first. See [this](https://github.com/zk00006/OpenTLD/issues/6) issue.
 
