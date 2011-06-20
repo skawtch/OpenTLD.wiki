@@ -12,6 +12,16 @@ You will need some extension toolboxes for Matlab, see below.
 
 3) Compilation of mex files: check paths in 'compile.m' file, run 'compile.m'
 
+3.1) If you are using Matlab 2011a, in TLD source, comment out the following lines in lk.cpp, fern.cpp, and bb_overlap.cpp  (Otherwise, you will get an error about int being undefined which is a no-no in 2010):
+
+    #ifdef _CHAR16_T 
+
+    #define CHAR16_T 
+
+    #endif 
+
+
+
 4) run 'run_TLD.m', TLD should track a motorbike
 
 
