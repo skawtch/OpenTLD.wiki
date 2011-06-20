@@ -17,7 +17,7 @@ You've seen the motor bike example running, but how do you load your own movie?
 
 1. Install [ffmpeg](http://ffmpeg.org/) or another tool that can convert a video into a frame image sequence.
 2. Make a new folder for your own movie (we take /path/to/input/ as an example path).
-3. Convert the movie. For ffmpeg, use: `ffmpeg -i movie.avi -sameq /path/to/input/%5d.png`.
+3. Convert the movie. For ffmpeg, use: `ffmpeg -i movie.avi -sameq /path/to/input/%5d.png` or `dos('ffmpeg -i movie.avi -sameq /path/to/input/%5d.png')` from within Matlab on Windows.
 Note: consider using .jpg which might save disk space and time (during tracking).
 4. (optional) Define the bounding box of the first frame by creating `/path/to/input/init.txt` and filling it with the following numbers:
 `X_topleft,Y_topleft,X_bottomright,Y_bottomright`. For example: `101,200,320,299`
@@ -34,8 +34,13 @@ Maybe you would like to make a movie of the tracking process to show it to other
 
 1. Open `other/run_TLD_demo.m` and set the `save` variable to `1` like this:
 `opt.plot = struct('pex',1,'nex',1,'save',1, ...`
+(You may need to move run_TLD_demo.m from ./other/ to ./ in older for it to have access to the functions in ./tld/)
 2. Start the tracking process by running `other/run_TLD_demo.m`.
 3. Now each frame is saved to the to the `_snapshots/` folder. Use `ffmpeg` (or another tool) to reconstruct it to a movie:
 `ffmpeg -i _snapshots/%05d.png -sameq movie.mp4`
+If you wish to do this from Matlab on Windows you can navigate to the _snapshots/ directory, and enter:
+`dos '(ffmpeg -i _snapshots/%05d.png -sameq movie.mp4')`
+You may need to tell Windows where to find ffmpeg which you can do like this:
+`dos('<system_path_to_ffmpeg> -i _snapshots/%05d.png -sameq movie.mp4')`
 
 Note that enabling saving will lower your frame rate (fps).
