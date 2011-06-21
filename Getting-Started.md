@@ -9,7 +9,7 @@ You can use  your own camera for tracking.
 2. Use `a=imaqhwinfo('intalled_adaptor_name'); a.DeviceInfo` to figure out the supported formats.
 3. Open `initcamera.m` and change the line `source.vid = videoinput('winvideo', 1,'YUY2_320x240');` with your adaptor name and format.
 4. Open `run_TLD.m` and set `camera` to `1` like this:
-`opt.source = struct('camera',0, ...`
+`opt.source = struct('camera',1, ...`
 5. Run `run_TLD.m` to start tracking. It will pop up a figure with an image from your camera in which you can draw the bounding box.
 
 ## Load your own movie
