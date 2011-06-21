@@ -34,8 +34,7 @@ Maybe you would like to make a movie of the tracking process to show it to other
 
 1. Open `other/run_TLD_demo.m` and set the `save` variable to `1` like this:
 `opt.plot = struct('pex',1,'nex',1,'save',1, ...`
-(You may need to move run_TLD_demo.m from ./other/ to ./ in older for it to have access to the functions in ./tld/)
-2. Start the tracking process by running `other/run_TLD_demo.m`.
+2. Start the tracking process by running `other/run_TLD_demo.m`. (Troubleshooting: if you receive the error `??? Undefined function or method 'tldDemo' for input arguments of type 'struct'.`, make sure that your current MATLAB folder is the OpenTLD root, so jump out of the 'other' folder. Then while running, MATLAB could popup a message `File .../run_TLD_demo.m is not found in the current folder or in the MATLAB path`. Choose `Add to Path` to solve this.)
 3. Now each frame is saved to the to the `_snapshots/` folder. Use `ffmpeg` (or another tool) to reconstruct it to a movie:
 `ffmpeg -i _snapshots/%05d.png -sameq movie.mp4`
 If you wish to do this from Matlab on Windows you can navigate to the _snapshots/ directory, and enter:
