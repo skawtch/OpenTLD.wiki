@@ -96,11 +96,13 @@ To make it work simply follow the windows 7 x32 bits step guide above
 you can get the old version free at http://developer.apple.com/ (you will need to register a free developer account), alternatively get it from the Mac AppStore
 
 2a)  Install Matlab (>= R2009b) (>=R2011a for webcam support). You will need some extension toolboxes, see below.
+**Be mindful of what versions of Xcode and Matlab you're running - may need a patch for xcode 4.2 LLVM gcc-4.2 available from the mathworks site : http://www.mathworks.co.uk/support/solutions/en/data/1-FR6LXJ/index.html (Lion, Matlab 2011a, xcode 4.2)**
 
 2b) There are efforts underway to make TLD work with Octave, an open source alternative to Matlab.
 See the section _Alternatives to Matlab_ below for more info.
 
-3) Install OpenCV (see [[Installing OpenCV for OS X]] for help) 
+3) Install OpenCV (see [[Installing OpenCV for OS X]] for help)
+**You may encounter libtiff run time errors due to older versions, have a poke about dir's /Applications/matlab/bin/maci64 and opt/local/lib as Matlab might be referencing an older version (Lion, Matlab 2011a, xcode 4.2)**
 
 4a) replace 'compile.m' in OpenTLD with the modified 'compile.m' at https://github.com/nemesit/OpenTLD/blob/master/compile.m
 
@@ -118,6 +120,14 @@ You also have to edit the line
 in 'run_TLD.m' to
 
 `opt.source          = struct('camera',1,'input','_input/','bb0',[]);`
+
+If you're running openCV 2.3 you may also need to edit the following line in lk.cpp (Lion, Matlab 2011a, xcode 4.2)
+
+cvCalcOpticalFlowPyrLK( IMG[J], IMG[I], PYR[J], PYR[I], points[1], points[2], nPts, cvSize(win_size,win_size), Level, 0     , 0, cvTermCriteria(CV_TERMCRIT_ITER|CV_TERMCRIT_EPS,20,0.03), CV_LKFLOW_INITIAL_GUESSES | CV_LKFLOW_PYR_A_READY | CV_LKFLOW_PYR_B_READY );
+
+to
+
+cvCalcOpticalFlowPyrLK( IMG[J], IMG[I], PYR[J], PYR[I], points[1], points[2], nPts, cvSize(win_size,win_size), Level, status     , 0, cvTermCriteria(CV_TERMCRIT_ITER|CV_TERMCRIT_EPS,20,0.03), CV_LKFLOW_INITIAL_GUESSES | CV_LKFLOW_PYR_A_READY | CV_LKFLOW_PYR_B_READY ); 
 
 ### Linux
 1) Install OpenCV
