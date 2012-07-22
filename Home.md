@@ -1,3 +1,3 @@
-[Installing](Installing)
+[[Installing]]
 
-[Roadmap](Roadmap)
+[[Roadmap]]
