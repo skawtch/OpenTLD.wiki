@@ -1,6 +1,6 @@
 ## Dependencies
-* OpenCV [Homepage](http://opencv.org/)
-* CMake [Homepage](http://www.cmake.org/)
+* OpenCV ([Homepage](http://opencv.org/))
+* CMake ([Homepage](http://www.cmake.org/))
 
 ## Ubuntu
 **Install dependencies**  
