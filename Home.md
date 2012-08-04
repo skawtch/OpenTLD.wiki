@@ -1,3 +1,3 @@
-[[Installing]]
-
-[[Roadmap]]
+* [[Installing]]
+* [[Building]]
+* [[Roadmap]]
