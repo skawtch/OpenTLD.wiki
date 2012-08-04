@@ -18,5 +18,7 @@ You can use the cmake-gui to build the project (`sudo apt-get install cmake-gui`
 
 **Compilation**  
 Navigate with the terminal to the binary path and type following:
-`make`
+```
+make
+```
 The binary file is located in `./bin/opentld`.
