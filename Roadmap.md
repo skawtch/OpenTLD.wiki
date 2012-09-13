@@ -1,6 +1,10 @@
-## OpenCV 0.2.x
+## Upcoming Versions
+
+### OpenCV 1.4.x
+* Windows NSIS installer
+
+## Published Versions
+
+### OpenCV 1.3.x
 * Ubuntu PPA (Personal Package Archives)
 * QT-config dialog
-
-## OpenCV 0.3.x
-* Windows NSIS installer
