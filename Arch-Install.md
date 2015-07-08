@@ -20,6 +20,8 @@ gcc
 
 gcc-libs
 
+qt4
+
 (AUR)
 
 libavutil-52
