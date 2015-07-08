@@ -1,2 +1,3 @@
 * [[Installing]]
 * [[Building]]
+* [[Arch Install]]
